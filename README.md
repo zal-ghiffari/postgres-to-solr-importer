@@ -313,4 +313,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=zal-ghiffari/postgresql-solr-importer&type=Date)](https://star-history.com/#zal-ghiffari/postgresql-solr-importer&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=zal-ghiffari/postgres-to-solr-importer&type=Date)](https://star-history.com/#zal-ghiffari/postgres-to-solr-importer&Date)
